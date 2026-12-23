@@ -1,0 +1,30 @@
+# Raw and intermediate data are rebuilt by the pipeline, not version controlled.
+# Everything needed to regenerate them is in scripts/ and data/provenance.jsonl.
+
+# Docking output is large and regenerable from the receptors, ligands and
+# the parameters recorded in docs/protocol.md.
+data/docking/
+*.pdbqt
+*.dlg
+
+.venv/
+__pycache__/
+*.pyc
+*.part
+.DS_Store
+
+# Results are evidence and belong in the repository; bulk inputs and poses do
+# not. The CSVs below are small, and without them nobody can check a claim in
+# the manuscript against the numbers that produced it.
+!data/provenance.jsonl
+
+
+# Git cannot re-include a file whose parent directory is excluded, so the
+# contents of data/interim are excluded one level down and the result CSVs
+# are then added back. Excluding the directory itself would silently drop
+# them however many negations followed.
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/*.csv
+data/docking/

@@ -1,0 +1,6 @@
+target_key,pdb_id,cocrystal_ligand,cocrystal_name,redock_control,exhaustiveness,seeds,affinity_top,rmsd_top,rmsd_best,rmsd_top_per_seed,n_poses,net_charge,protonation_changes,verdict,note
+ace,1O86,LPR,Lisinopril,yes,32,61453 61454 61455,-6.98,7.99,7.14,61453:7.99; 61454:8.01; 61455:7.99,9,0,COOH->COO- @0; COOH->COO- @22; N->NH+ @12; N->NH+ @13,fail,"crystal pose not reproduced; check the grid box, chain selection and protonation before using this target"
+at1r,4YAY,ZD7,ZD7155,yes,8,61453,-10.56,0.36,0.36,61453:0.36,9,0,,pass,
+renin,2V0Z,C41,Aliskiren,yes,32,61453 61454 61455,-8.88,1.26,1.26,61453:1.57; 61454:1.68; 61455:1.26,9,1,N->NH+ @21,pass,
+ace2,1R4L,XX5,MLN-4760,yes,32,61453 61454 61455,-7.53,8.46,5.82,61453:8.48; 61454:8.46; 61455:8.49,9,-1,COOH->COO- @2; COOH->COO- @11; N->NH+ @8,fail,"crystal pose not reproduced; check the grid box, chain selection and protonation before using this target"
+cyp11b2,4DVQ,1CA,Deoxycorticosterone (substrate),partial,32,61453 61454 61455,-12.85,0.43,0.43,61453:0.50; 61454:0.43; 61455:0.47,7,0,,pass,

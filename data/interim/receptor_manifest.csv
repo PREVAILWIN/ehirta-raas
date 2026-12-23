@@ -1,0 +1,6 @@
+target_key,pdb_id,chain,protein_atoms,cofactor,cofactor_atoms,ligand_atoms,dropped_fusion_residues,dropped_hetero,altloc_resolved,receptor_path,ref_ligand_path,pdbqt_path,pdbqt_atoms,pdbqt_check,status
+ace,1O86,A,4660,ZN,1,29,0,CL:2;GLY:4;HOH:570,0,data\interim\receptors\ace_receptor.pdb,data\interim\receptors\ace_ref_ligand.pdb,,,,ok
+at1r,4YAY,A,2256,,0,33,821,,0,data\interim\receptors\at1r_receptor.pdb,data\interim\receptors\at1r_ref_ligand.pdb,,,,ok
+renin,2V0Z,C,2597,,0,39,0,HOH:352;NAG:14,0,data\interim\receptors\renin_receptor.pdb,data\interim\receptors\renin_ref_ligand.pdb,,,,ok
+ace2,1R4L,A,4853,ZN,1,28,0,CL:1;HOH:13;NAG:28,0,data\interim\receptors\ace2_receptor.pdb,data\interim\receptors\ace2_ref_ligand.pdb,,,,ok
+cyp11b2,4DVQ,A,3758,HEM,43,24,0,HOH:31;SO4:5,0,data\interim\receptors\cyp11b2_receptor.pdb,data\interim\receptors\cyp11b2_ref_ligand.pdb,,,,ok

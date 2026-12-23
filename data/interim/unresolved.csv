@@ -1,0 +1,18 @@
+source,query,kind,http_status,reason
+DUKE,12-DEOXY-4BETA-HYDROXYPHORBOL-13-DODECANOATE-20-ACETATE,name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,12-DEOXY-4BETA-HYDROXYPHORBOL-13-PHENYLACETATE-20-ACETATE,name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,12-DEOXYPHORBOL-13-PHENYLACETATE-16-O-ALPHA-METHYLETC.,name,,name is truncated in the source database
+DUKE,"20-O-ACETYLRESENIFERENOL-9,13,14-ORTHOPHENYLACETATE",name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,"3,4-DIOXYPHENYLALANINE",name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,CHLOROPHENOLIC-ACID,name,,not a specific compound name
+DUKE,EUPHORBOL-HEXOCOSONATE,name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,FRIEDALIN,name,404,no PubChem record for this identifier; tried 2 variants
+DUKE,JAMBULOL,name,404,no PubChem record for this identifier; tried 2 variants
+DUKE,L-HEXACOSANOL,name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,METHYLENE-CYCLOARTENOL,name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,"PELARGONIN-3,5-DIGLUCOSIDE",name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,QUERCETIN-3-BETA-D-GLUCURONIDE,name,404,no PubChem record for this identifier; tried 3 variants
+DUKE,TANNIC-ACID,name,,"mixture of variable composition, not a single structure"
+LOTUS,DTGKSKDOIYIVQL-IUNFSSIHNA-N,inchikey,404,no PubChem record for this identifier
+LOTUS,OHUFYQPHPPUYFV-JDEDCZITSA-N,inchikey,404,no PubChem record for this identifier
+LOTUS,XVFMGWDSJLBXDZ-UHFFFAOYSA-N,inchikey,404,no PubChem record for this identifier
