@@ -5,10 +5,15 @@
 The fifteen best-scoring constituents in section 3.3 are exactly the
 compounds a study of this design would ordinarily nominate as leads.
 Pentacyclic triterpenes are plausible candidates on their face. They are
-genuinely present in *Euphorbia hirta*, several have reported cardiovascular
-activity [REF: triterpene cardiovascular pharmacology], and a table showing
-alpha-amyrin and taraxerol at the head of a ranked list against the
-angiotensin II type 1 receptor would read as a satisfying result.
+genuinely present in *Euphorbia hirta*, and the two at the head of our
+ranking both have reported cardiovascular activity. Nanoencapsulated
+alpha-amyrin normalised blood pressure and preserved endothelium-dependent
+vasodilation in spontaneously hypertensive rats with metabolic syndrome [2],
+and taraxerol reduced serum creatine kinase-MB in isoproterenol-induced
+cardiotoxicity [3]. A table showing alpha-amyrin and taraxerol at the head of
+a ranked list against the angiotensin II type 1 receptor would read as a
+satisfying result, and the second of those two reports uses the same marker
+as the animal work that prompted this study.
 
 The correlation in section 3.3 is the reason we do not present it as one.
 When molecular weight accounts for about 40% of the variance in a ranking,
@@ -25,9 +30,15 @@ they are large, rigid and greasy, because those two hypotheses predict the
 same ranking. Cholesterol at rank twelve shows the second hypothesis has
 genuine explanatory power here.
 
-The size dependence of docking scores is not a new observation [REF: scoring
-function size bias]. What we would emphasise is how completely it is hidden
-by the usual presentation. A ranked table of plant constituents carries no
+The size dependence of docking scores is not a new observation. A systematic
+analysis of docking failures across DUD-E reports a Pearson correlation of
+-0.31 between molecular weight and the AutoDock Vina score, and traces it to
+the composition of the PDBbind refined set the function was trained on; the
+same analysis finds no such correlation for DOCK 3.7 [4]. Our Spearman
+correlation of -0.637 on a 85-compound natural product set is considerably
+stronger than that benchmark figure, which is what a narrow, structurally
+homogeneous compound set should be expected to produce. What we would
+emphasise is how completely the effect is hidden by the usual presentation. A ranked table of plant constituents carries no
 indication of the correlation, and the control most often reported, a fatty
 acid or similar, does not detect it.
 
@@ -133,3 +144,27 @@ plant constituents.
 
 The triterpenes at the head of our ranking may well be worth studying. On
 this evidence we cannot say that our ranking is why.
+
+## 7. References
+
+1. Ali MZ, Mehmood MH, Saleem M, Hamid Akash MS, Malik A. Pharmacological
+   evaluation of *Euphorbia hirta*, *Fagonia indica* and *Capparis decidua* in
+   hypertension through in-vivo and in vitro-assays. *Heliyon*. 2021;7(10):e08094.
+   doi:10.1016/j.heliyon.2021.e08094
+
+2. da Silva GP, Pael LAB, da Silva MLF, de Azevedo MM, de Carvalho TLGS,
+   Moraes AV, Balouta HD, Aires LAM, de Souza TP, et al.; Gasparotto Junior A.
+   Cardioprotective effect of nanoencapsulated alpha-amyrin in spontaneously
+   hypertensive rats with metabolic syndrome. *Pharmaceuticals*.
+   2026;19(10):1599. doi:10.3390/ph19101599
+   [VERIFY: the author list on the publisher page is truncated; complete it
+   from the PDF before submission.]
+
+3. Aodah AH, Devi S, Alkholifi FK, Yusufoglu HS, Foudah AI, Alam A. Effects of
+   taraxerol on oxidative and inflammatory mediators in isoproterenol-induced
+   cardiotoxicity in an animal model. *Molecules*. 2023;28(10):4089.
+   doi:10.3390/molecules28104089
+
+4. Xu M, Shen C, Yang J, Wang Q, Huang N. Systematic investigation of docking
+   failures in large-scale structure-based virtual screening. *ACS Omega*.
+   2022;7(43):39417-39428. doi:10.1021/acsomega.2c05826

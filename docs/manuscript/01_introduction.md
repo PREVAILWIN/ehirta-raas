@@ -1,16 +1,20 @@
 # What molecular docking can and cannot establish about a medicinal plant: *Euphorbia hirta* and the renin-angiotensin-aldosterone system
 
-**Citations.** Square-bracketed `[REF: ...]` markers mark claims that need a
-primary source. They are deliberately left empty. No reference in this
-manuscript has been generated without being retrieved and checked, and a
-marker is a task rather than a gap to be filled by plausible-looking text.
+**Citations.** Numbered references in section 7 were retrieved and read
+before being cited; none was generated from memory. One square-bracketed
+`[REF: ...]` marker remains, for the authors' own dissertation, which cannot
+be cited until it is deposited and carries an identifier. A marker is a task
+rather than a gap to be filled by plausible-looking text.
 
 ## 1. Introduction
 
 *Euphorbia hirta* L. is used across West Africa for conditions including
-hypertension, and a body of pharmacological work reports cardiovascular
-activity for its extracts [REF: ethnobotanical use and cardiovascular
-pharmacology of E. hirta]. Work in our own laboratory found that an aqueous
+hypertension, and pharmacological work reports cardiovascular activity for
+its extracts. An aqueous-methanol extract lowered the rise in systolic
+pressure in arsenic-induced hypertensive rats and relaxed phenylephrine- and
+potassium-contracted aortic rings, which its authors attribute to
+endothelium-dependent vasorelaxation together with calcium-channel
+antagonism [1]. Work in our own laboratory found that an aqueous
 extract altered creatine kinase-MB in angiotensin II-treated rats, with
 losartan as the positive control [REF: our dissertation, once deposited].
 Findings of that kind raise an obvious question, and it is the question that
