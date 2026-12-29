@@ -1,0 +1,7 @@
+target_key,name,form,role,cid,inchikey,molecular_formula,molecular_weight,net_charge,rotatable_bonds,heavy_atoms,torsdof,stage,exhaustiveness,seeds,seed_scores,affinity_mean,affinity_sd,affinity_best,affinity_spread,converged,status,note
+at1r,losartan,rule,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,0,8,30,9,screen,8,1,-8.84,-8.836,0.000,-8.84,0.00,"n/a, single seed",ok,
+at1r,losartan,rule,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,0,8,30,9,protocol,32,3,-8.84; -8.88; -8.88,-8.864,0.023,-8.88,0.04,yes,ok,
+at1r,losartan,tetrazolate,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,-1,8,30,9,screen,8,1,-8.67,-8.671,0.000,-8.67,0.00,"n/a, single seed",ok,
+at1r,losartan,tetrazolate,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,-1,8,30,9,protocol,32,3,-8.58; -8.61; -8.62,-8.604,0.023,-8.62,0.04,yes,ok,
+at1r,olmesartan,,"AT1R antagonist, free acid",,,,,,,,,,,,,,,,,,fetch_failed,curl exited 6
+at1r,candesartan,,"AT1R antagonist, free acid",,,,,,,,,,,,,,,,,,fetch_failed,curl exited 6
