@@ -449,6 +449,44 @@ no reported affinity for the angiotensin II type 1 receptor, and it outscores
 75 of the 87 constituents examined. Its rank is not evidence about
 cholesterol. It is evidence about the ranking.
 
+### 3.5 A reference antagonist does not reach the top of the ranking
+
+The preceding sections show that the ranking responds to size. They do not
+by themselves establish that it fails to respond to binding, because no
+molecule known to bind the receptor had been run through it.
+
+Losartan is the appropriate test. It is a selective angiotensin II type 1
+receptor antagonist, and it was the positive control in the *in vivo*
+experiment that this computational work was undertaken to explain. It was
+docked against the same receptor, in the same box, at the same settings as
+the constituents, and prepared by the same script.
+
+Losartan scores -8.84 kcal/mol and would rank 24th of 87. Twenty-three
+reported constituents of *Euphorbia hirta* score better, and so does
+cholesterol at -10.07.
+
+Ionisation was checked rather than assumed, because our protonation rule
+covers carboxylic acids and aliphatic amines and does not cover tetrazoles,
+which leaves losartan neutral where at pH 7.4 it is substantially anionic.
+Docked as the tetrazolate, losartan scores -8.67, marginally worse than the
+neutral form. The result is not an artefact of the protonation rule, and we
+report both numbers rather than the more convenient one.
+
+At protocol settings the two forms give -8.88 and -8.62 kcal/mol with seed
+spreads of 0.04, so neither figure reflects incomplete sampling.
+
+Losartan carries nine rotatable bonds against the rigid fused ring systems
+at the head of the ranking, so part of this gap is the flexibility penalty
+identified in section 3.3 rather than an independent failure. We also docked
+the parent drug; the active metabolite EXP3174 is the more potent species at
+this receptor, which makes our test of the method the more lenient one.
+
+What this establishes is specific. It is not evidence that the triterpenes
+fail to bind, nor that losartan fails to bind. It is evidence that this
+scoring function, on this target, does not place a known antagonist above
+bulk plant constituents, and that a ranking it produces therefore carries no
+demonstrated information about affinity for this receptor.
+
 
 ## 4. Discussion
 
@@ -481,6 +519,18 @@ cannot distinguish the hypothesis that they bind from the hypothesis that
 they are large, rigid and greasy, because those two hypotheses predict the
 same ranking. Cholesterol at rank twelve shows the second hypothesis has
 genuine explanatory power here.
+
+Section 3.5 closes the argument from the other side. Cholesterol establishes
+that a molecule with no claim on this receptor can reach the top of the
+ranking. Losartan establishes that a molecule with every claim on it does
+not: the reference antagonist, and the positive control in the animal
+experiment this study was built to explain, ranks 24th of 87 and is beaten
+by a membrane sterol. A ranking that admits the one and excludes the other
+is not ordering compounds by affinity for this receptor.
+
+The consequence for this study is that the ranking in section 3.3 should not
+be read as a list of candidates at all. We report it because suppressing it
+would hide the finding, not because its order carries information.
 
 The size dependence of docking scores is not a new observation. A systematic
 analysis of docking failures across DUD-E reports a Pearson correlation of
@@ -585,14 +635,16 @@ We set out to rank the reported constituents of *Euphorbia hirta* against
 the renin-angiotensin-aldosterone system and we report instead the
 conditions under which such a ranking can be believed.
 
-Three findings are transferable beyond this plant. Two curated databases
+Four findings are transferable beyond this plant. Two curated databases
 agree on 17 of 96 structures, so the compound set is substantially a
 consequence of the source chosen. Pose validation fails specifically where
 the control ligand coordinates a catalytic metal, which identifies in
-advance the targets on which default scoring should not be used. And a
+advance the targets on which default scoring should not be used. A
 constituent ranking that looks chemically sensible is correlated with
 molecular weight at rho = -0.637, with a membrane sterol outscoring 75 of 87
-plant constituents.
+plant constituents. And the reference antagonist for the one validated
+target ranks 24th of 87, below that sterol, which is the check that decides
+whether such a ranking means anything and the one most easily omitted.
 
 The triterpenes at the head of our ranking may well be worth studying. On
 this evidence we cannot say that our ranking is why.

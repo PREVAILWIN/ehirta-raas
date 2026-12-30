@@ -521,6 +521,15 @@ def finish(rows: list[dict], out_csv: Path) -> int:
             continue
         merged[k] = r
 
+    # A fetch failure carries no form and no stage, so it keys differently
+    # from that compound's results and would otherwise sit beside them as a
+    # phantom row saying the compound failed when it did not.
+    have_results = {r.get("name") for r in merged.values()
+                    if r.get("status") == "ok"}
+    merged = {k: r for k, r in merged.items()
+              if not (r.get("status") != "ok" and not r.get("stage")
+                      and r.get("name") in have_results)}
+
     ordered = sorted(merged.values(),
                      key=lambda r: (r.get("name", ""), r.get("form", ""),
                                     r.get("stage", "")))

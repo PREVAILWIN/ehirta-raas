@@ -109,3 +109,41 @@ control, serves as the control that was missing. It is a membrane sterol with
 no reported affinity for the angiotensin II type 1 receptor, and it outscores
 75 of the 87 constituents examined. Its rank is not evidence about
 cholesterol. It is evidence about the ranking.
+
+### 3.5 A reference antagonist does not reach the top of the ranking
+
+The preceding sections show that the ranking responds to size. They do not
+by themselves establish that it fails to respond to binding, because no
+molecule known to bind the receptor had been run through it.
+
+Losartan is the appropriate test. It is a selective angiotensin II type 1
+receptor antagonist, and it was the positive control in the *in vivo*
+experiment that this computational work was undertaken to explain. It was
+docked against the same receptor, in the same box, at the same settings as
+the constituents, and prepared by the same script.
+
+Losartan scores -8.84 kcal/mol and would rank 24th of 87. Twenty-three
+reported constituents of *Euphorbia hirta* score better, and so does
+cholesterol at -10.07.
+
+Ionisation was checked rather than assumed, because our protonation rule
+covers carboxylic acids and aliphatic amines and does not cover tetrazoles,
+which leaves losartan neutral where at pH 7.4 it is substantially anionic.
+Docked as the tetrazolate, losartan scores -8.67, marginally worse than the
+neutral form. The result is not an artefact of the protonation rule, and we
+report both numbers rather than the more convenient one.
+
+At protocol settings the two forms give -8.88 and -8.62 kcal/mol with seed
+spreads of 0.04, so neither figure reflects incomplete sampling.
+
+Losartan carries nine rotatable bonds against the rigid fused ring systems
+at the head of the ranking, so part of this gap is the flexibility penalty
+identified in section 3.3 rather than an independent failure. We also docked
+the parent drug; the active metabolite EXP3174 is the more potent species at
+this receptor, which makes our test of the method the more lenient one.
+
+What this establishes is specific. It is not evidence that the triterpenes
+fail to bind, nor that losartan fails to bind. It is evidence that this
+scoring function, on this target, does not place a known antagonist above
+bulk plant constituents, and that a ranking it produces therefore carries no
+demonstrated information about affinity for this receptor.

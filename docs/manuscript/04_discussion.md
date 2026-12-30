@@ -30,6 +30,18 @@ they are large, rigid and greasy, because those two hypotheses predict the
 same ranking. Cholesterol at rank twelve shows the second hypothesis has
 genuine explanatory power here.
 
+Section 3.5 closes the argument from the other side. Cholesterol establishes
+that a molecule with no claim on this receptor can reach the top of the
+ranking. Losartan establishes that a molecule with every claim on it does
+not: the reference antagonist, and the positive control in the animal
+experiment this study was built to explain, ranks 24th of 87 and is beaten
+by a membrane sterol. A ranking that admits the one and excludes the other
+is not ordering compounds by affinity for this receptor.
+
+The consequence for this study is that the ranking in section 3.3 should not
+be read as a list of candidates at all. We report it because suppressing it
+would hide the finding, not because its order carries information.
+
 The size dependence of docking scores is not a new observation. A systematic
 analysis of docking failures across DUD-E reports a Pearson correlation of
 -0.31 between molecular weight and the AutoDock Vina score, and traces it to
@@ -133,14 +145,16 @@ We set out to rank the reported constituents of *Euphorbia hirta* against
 the renin-angiotensin-aldosterone system and we report instead the
 conditions under which such a ranking can be believed.
 
-Three findings are transferable beyond this plant. Two curated databases
+Four findings are transferable beyond this plant. Two curated databases
 agree on 17 of 96 structures, so the compound set is substantially a
 consequence of the source chosen. Pose validation fails specifically where
 the control ligand coordinates a catalytic metal, which identifies in
-advance the targets on which default scoring should not be used. And a
+advance the targets on which default scoring should not be used. A
 constituent ranking that looks chemically sensible is correlated with
 molecular weight at rho = -0.637, with a membrane sterol outscoring 75 of 87
-plant constituents.
+plant constituents. And the reference antagonist for the one validated
+target ranks 24th of 87, below that sterol, which is the check that decides
+whether such a ranking means anything and the one most easily omitted.
 
 The triterpenes at the head of our ranking may well be worth studying. On
 this evidence we cannot say that our ranking is why.
