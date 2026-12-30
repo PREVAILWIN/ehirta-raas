@@ -32,11 +32,13 @@ genuine explanatory power here.
 
 Section 3.5 closes the argument from the other side. Cholesterol establishes
 that a molecule with no claim on this receptor can reach the top of the
-ranking. Losartan establishes that a molecule with every claim on it does
-not: the reference antagonist, and the positive control in the animal
-experiment this study was built to explain, ranks 24th of 87 and is beaten
-by a membrane sterol. A ranking that admits the one and excludes the other
-is not ordering compounds by affinity for this receptor.
+ranking. Three marketed antagonists establish that molecules with every
+claim on it do not: olmesartan, candesartan and losartan rank 17th, 19th and
+24th of 87, all below that sterol, in either ionisation state. Losartan
+carries the most weight of the three, being the positive control in the
+animal experiment this study was built to explain. A ranking that admits the
+sterol and excludes all three drugs is not ordering compounds by affinity
+for this receptor.
 
 The consequence for this study is that the ranking in section 3.3 should not
 be read as a list of candidates at all. We report it because suppressing it
@@ -152,9 +154,10 @@ the control ligand coordinates a catalytic metal, which identifies in
 advance the targets on which default scoring should not be used. A
 constituent ranking that looks chemically sensible is correlated with
 molecular weight at rho = -0.637, with a membrane sterol outscoring 75 of 87
-plant constituents. And the reference antagonist for the one validated
-target ranks 24th of 87, below that sterol, which is the check that decides
-whether such a ranking means anything and the one most easily omitted.
+plant constituents. And three marketed antagonists of the one validated
+target rank 17th, 19th and 24th of 87, all below that sterol, which is the
+check that decides whether such a ranking means anything and the one most
+easily omitted.
 
 The triterpenes at the head of our ranking may well be worth studying. On
 this evidence we cannot say that our ranking is why.

@@ -1,7 +1,13 @@
 target_key,name,form,role,cid,inchikey,molecular_formula,molecular_weight,net_charge,rotatable_bonds,heavy_atoms,torsdof,stage,exhaustiveness,seeds,seed_scores,affinity_mean,affinity_sd,affinity_best,affinity_spread,converged,status,note
-at1r,candesartan,,"AT1R antagonist, free acid",,,,,,,,,,,,,,,,,,fetch_failed,curl exited 7 (could not connect)
+at1r,candesartan,rule,"AT1R antagonist, free acid",2541,HTQMVQVXFRQIKW-UHFFFAOYSA-N,C24H20N6O3,440.5,-1,7,33,7,protocol,32,3,-9.24; -9.19; -9.22,-9.217,0.025,-9.24,0.05,yes,ok,
+at1r,candesartan,rule,"AT1R antagonist, free acid",2541,HTQMVQVXFRQIKW-UHFFFAOYSA-N,C24H20N6O3,440.5,-1,7,33,7,screen,8,1,-9.20,-9.204,0.000,-9.20,0.00,"n/a, single seed",ok,
+at1r,candesartan,tetrazolate,"AT1R antagonist, free acid",2541,HTQMVQVXFRQIKW-UHFFFAOYSA-N,C24H20N6O3,440.5,-2,7,33,7,protocol,32,3,-8.86; -8.90; -8.82,-8.861,0.043,-8.90,0.08,yes,ok,
+at1r,candesartan,tetrazolate,"AT1R antagonist, free acid",2541,HTQMVQVXFRQIKW-UHFFFAOYSA-N,C24H20N6O3,440.5,-2,7,33,7,screen,8,1,-8.86,-8.857,0.000,-8.86,0.00,"n/a, single seed",ok,
 at1r,losartan,rule,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,0,8,30,9,protocol,32,3,-8.84; -8.88; -8.88,-8.864,0.023,-8.88,0.04,yes,ok,
 at1r,losartan,rule,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,0,8,30,9,screen,8,1,-8.84,-8.836,0.000,-8.84,0.00,"n/a, single seed",ok,
 at1r,losartan,tetrazolate,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,-1,8,30,9,protocol,32,3,-8.58; -8.61; -8.62,-8.604,0.023,-8.62,0.04,yes,ok,
 at1r,losartan,tetrazolate,positive control in the animal experiment,3961,PSIFNNKUMBGKDQ-UHFFFAOYSA-N,C22H23ClN6O,422.9,-1,8,30,9,screen,8,1,-8.67,-8.671,0.000,-8.67,0.00,"n/a, single seed",ok,
-at1r,olmesartan,,"AT1R antagonist, free acid",,,,,,,,,,,,,,,,,,fetch_failed,curl exited 7 (could not connect)
+at1r,olmesartan,rule,"AT1R antagonist, free acid",158781,VTRAEEWXHOVJFV-UHFFFAOYSA-N,C24H26N6O3,446.5,-1,8,33,9,protocol,32,3,-9.52; -9.48; -9.47,-9.490,0.027,-9.52,0.05,yes,ok,
+at1r,olmesartan,rule,"AT1R antagonist, free acid",158781,VTRAEEWXHOVJFV-UHFFFAOYSA-N,C24H26N6O3,446.5,-1,8,33,9,screen,8,1,-9.52,-9.521,0.000,-9.52,0.00,"n/a, single seed",ok,
+at1r,olmesartan,tetrazolate,"AT1R antagonist, free acid",158781,VTRAEEWXHOVJFV-UHFFFAOYSA-N,C24H26N6O3,446.5,-2,8,33,9,protocol,32,3,-9.18; -9.11; -9.09,-9.126,0.048,-9.18,0.09,yes,ok,
+at1r,olmesartan,tetrazolate,"AT1R antagonist, free acid",158781,VTRAEEWXHOVJFV-UHFFFAOYSA-N,C24H26N6O3,446.5,-2,8,33,9,screen,8,1,-8.99,-8.992,0.000,-8.99,0.00,"n/a, single seed",ok,

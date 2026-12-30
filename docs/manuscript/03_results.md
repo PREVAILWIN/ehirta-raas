@@ -116,34 +116,45 @@ The preceding sections show that the ranking responds to size. They do not
 by themselves establish that it fails to respond to binding, because no
 molecule known to bind the receptor had been run through it.
 
-Losartan is the appropriate test. It is a selective angiotensin II type 1
-receptor antagonist, and it was the positive control in the *in vivo*
-experiment that this computational work was undertaken to explain. It was
+Three selective angiotensin II type 1 receptor antagonists were therefore
 docked against the same receptor, in the same box, at the same settings as
-the constituents, and prepared by the same script.
+the constituents, and prepared by the same script. Losartan matters most of
+the three: it was the positive control in the *in vivo* experiment that this
+computational work was undertaken to explain.
 
-Losartan scores -8.84 kcal/mol and would rank 24th of 87. Twenty-three
-reported constituents of *Euphorbia hirta* score better, and so does
-cholesterol at -10.07.
+Ionisation was checked rather than assumed. Our protonation rule covers
+carboxylic acids and aliphatic amines and does not cover tetrazoles, which
+every sartan carries, so each was docked both as the rule prepares it and as
+the tetrazolate that predominates at pH 7.4.
 
-Ionisation was checked rather than assumed, because our protonation rule
-covers carboxylic acids and aliphatic amines and does not cover tetrazoles,
-which leaves losartan neutral where at pH 7.4 it is substantially anionic.
-Docked as the tetrazolate, losartan scores -8.67, marginally worse than the
-neutral form. The result is not an artefact of the protonation rule, and we
-report both numbers rather than the more convenient one.
+| Antagonist | Net charge | Score | Rank of 87 |
+|---|---|---|---|
+| Olmesartan | -1 | -9.52 | 17 |
+| Candesartan | -1 | -9.20 | 19 |
+| Olmesartan, tetrazolate | -2 | -8.99 | 22 |
+| Candesartan, tetrazolate | -2 | -8.86 | 24 |
+| Losartan | 0 | -8.84 | 24 |
+| Losartan, tetrazolate | -1 | -8.67 | 24 |
+| *Cholesterol, for comparison* | *0* | *-10.07* | *12* |
 
-At protocol settings the two forms give -8.88 and -8.62 kcal/mol with seed
-spreads of 0.04, so neither figure reflects incomplete sampling.
+Every antagonist, in either ionisation state, is beaten by cholesterol and
+by at least sixteen reported constituents of *Euphorbia hirta*. Correcting
+the ionisation makes each one worse rather than better, moving the best from
+-9.52 to -8.99, so the result is not an artefact of the protonation rule and
+we report both states rather than the more convenient one.
 
-Losartan carries nine rotatable bonds against the rigid fused ring systems
-at the head of the ranking, so part of this gap is the flexibility penalty
-identified in section 3.3 rather than an independent failure. We also docked
-the parent drug; the active metabolite EXP3174 is the more potent species at
-this receptor, which makes our test of the method the more lenient one.
+At protocol settings the same six runs give seed spreads of 0.04 to 0.09
+kcal/mol, so none of these figures reflects incomplete sampling.
+
+Two features make this test more lenient than it could have been. The
+antagonists carry seven to nine rotatable bonds against the rigid fused ring
+systems at the head of the ranking, so part of the gap is the flexibility
+penalty identified in section 3.3 rather than an independent failure. And
+losartan was docked as the parent drug, where the active metabolite EXP3174
+is the more potent species at this receptor.
 
 What this establishes is specific. It is not evidence that the triterpenes
-fail to bind, nor that losartan fails to bind. It is evidence that this
+fail to bind, nor that the sartans fail to bind. It is evidence that this
 scoring function, on this target, does not place a known antagonist above
 bulk plant constituents, and that a ranking it produces therefore carries no
 demonstrated information about affinity for this receptor.
