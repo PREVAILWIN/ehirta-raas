@@ -1,0 +1,4 @@
+target_key,decoy_chembl_id,for_active,stage,exhaustiveness,seeds,molecular_weight,net_charge,heavy_atoms,torsdof,affinity_best,status,note
+at1r,CHEMBL6788,candesartan,screen,8,1,445.50,-1,33,10,-9.07,ok,
+at1r,CHEMBL267832,candesartan,screen,8,1,445.50,-1,33,9,-9.03,ok,
+at1r,CHEMBL6663,candesartan,screen,8,1,459.53,-1,34,9,-8.77,ok,
